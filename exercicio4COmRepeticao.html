@@ -1,0 +1,21 @@
+<script>
+//Elabore um script que solicite o nome de um aluno e duas notas. 
+//Em seguida calule e imprima a média e mostre se o aluno foi aprovado ou reprovado.
+//Para estar aprovado a média tem que ser acima de 6,5
+
+let aluno, nt1, nt2, media,status;
+
+    do{
+aluno = prompt('Digite o nome do aluno: ');
+nt1 = parseFloat(prompt('Digite a pimeira nota: '));
+nt2 = parseFloat(prompt('Digite a segunda nota:'));
+media = parseFloat((nt1+nt2)/2);
+    if(media > 6.5){
+        status = 'APROVADO'
+    }else{
+        status = 'REPROVADO'
+    }
+alert('O aluno '+ aluno +'  obteve uma media '+ media + ' estando ' + status);
+    }while(confirm('Deseja fazer o calculo para mais um aluno?'));
+    
+</script>

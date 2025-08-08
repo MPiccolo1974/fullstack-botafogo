@@ -1,0 +1,35 @@
+<script>
+//Elabore um script que solicite o nome de dois times de futebol e quanto gols cada um deles marcou.
+//Em seguida imprima o placar no formato:
+//time1 gols x gols time2
+//Deve tambem ser impresso o resultado do jogo: Vitoria o Time1 ou do time2 ou empate.
+
+let time1,time2,gols1,gols2,resultado;
+
+time1=prompt('Digite o nome de um time');
+    if(time1=='Flamengo'){
+        time1=prompt('Flamento é selecao digite o nome de um time');
+    }
+gols1=parseInt(prompt('digite a quantidade de gols:'));
+    if(gols1<0){
+        gols1=parseInt(prompt('Digite uma quantiade maior do que 0:'));
+    }
+time2=prompt('Digite o nome de outro time');
+     if(time2=='Flamengo'){
+        time2=prompt('Flamento é selecao digite o nome de um time');
+     }
+gols2=parseInt(prompt('Digite a quantidade de gols:'));
+if(gols1<0){
+        gols1=parseInt(prompt('Digite uma quantiade maior do que 0:'));
+}
+    if(gols1>gols2){
+        resultado=time1;
+        alert(time1+' '+gols1+' x '+gols2+' '+time2+'\nVitoria do '+resultado)
+    }else if(gols1<gols2){
+        resultado=time2;
+        alert(time1+' '+gols1+' x '+gols2+' '+time2+'\nVitoria do '+resultado)
+    }else{
+        resultado='Empate'
+        alert(time1+' '+gols1+' x '+gols2+' '+time2+' \n'+resultado);
+    }
+</script>

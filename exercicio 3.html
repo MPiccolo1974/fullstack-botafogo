@@ -1,0 +1,18 @@
+<script>
+var separador = ', ';
+var x = '';
+
+    do{ 
+        limite = prompt('Digite o limite...');
+
+        for(i=1;i<=limite; i++){
+            if(i== limite){
+                separador = ' .';
+            }
+            //document.write(i + separador);
+            x = x + i + separador;
+        }
+
+        alert(x);
+    }while(confirm('Deseja executar novamente'))
+</script>
